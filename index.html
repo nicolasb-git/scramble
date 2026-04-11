@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCRAMBLE: REBORN</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+        
+        <!-- CRT scanline effect -->
+        <div class="crt-overlay"></div>
+        
+        <!-- UI Overlay -->
+        <div id="ui-overlay">
+            <div class="top-bar">
+                <div class="score-container">
+                    <span>1P</span>
+                    <div id="score">000000</div>
+                </div>
+                <div class="high-score-container">
+                    <span>HI-SCORE</span>
+                    <div id="high-score">005000</div>
+                </div>
+                <div class="lives-container">
+                    <span>LIVES</span>
+                    <div id="lives-display">🚀🚀🚀</div>
+                </div>
+            </div>
+            
+            <div class="bottom-bar">
+                <div class="fuel-container">
+                    <span>FUEL</span>
+                    <div class="fuel-bar-wrapper">
+                        <div id="fuel-bar"></div>
+                    </div>
+                </div>
+                <div id="stage-info">STAGE 1: THE OUTSKIRTS</div>
+            </div>
+        </div>
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="overlay">
+            <h1>SCRAMBLE</h1>
+            <p>REBORN</p>
+            <div class="controls-hint">
+                <p>ARROWS / WASD TO MOVE</p>
+                <p>SPACE TO FIRE | SHIFT TO BOMB</p>
+            </div>
+            <button id="start-button">START MISSION</button>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over-screen" class="overlay hidden">
+            <h2>MISSION FAILED</h2>
+            <p id="final-score">SCORE: 000000</p>
+            <button id="restart-button">RETRY</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
